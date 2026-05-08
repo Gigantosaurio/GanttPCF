@@ -1,0 +1,82 @@
+[
+    {
+        "uuid": "a1",
+        "id": "1",
+        "name": "Proyecto A",
+        "start": "2025-10-02",
+        "end": "2025-10-16",
+        "allocation": 50
+    },
+    {
+        "uuid": "a4",
+        "id": "4",
+        "name": "Proyecto D",
+        "start": "2025-10-02",
+        "end": "2025-10-16",
+        "allocation": 100
+    },
+    {
+        "uuid": "a2",
+        "id": "2",
+        "name": "Proyecto B",
+        "start": "2025-10-17",
+        "end": "2025-10-24",
+        "allocation": 70
+    },
+    {
+        "uuid": "a5",
+        "id": "4",
+        "name": "Proyecto D",
+        "start": "2025-10-17",
+        "end": "2025-10-24",
+        "allocation": 50
+    },
+    {
+        "uuid": "a3",
+        "id": "3",
+        "name": "Proyecto C",
+        "start": "2025-10-25",
+        "end": "2025-11-24",
+        "allocation": 30
+    },
+    {
+        "uuid": "a7",
+        "id": "5",
+        "name": "Proyecto E",
+        "start": "2025-10-05",
+        "end": "2025-10-20",
+        "allocation": 40
+    },
+    {
+        "uuid": "a8",
+        "id": "6",
+        "name": "Proyecto F",
+        "start": "2025-10-10",
+        "end": "2025-10-25",
+        "allocation": 60
+    },
+    {
+        "uuid": "a9",
+        "id": "7",
+        "name": "Proyecto G",
+        "start": "2025-10-15",
+        "end": "2025-10-30",
+        "allocation": 80
+    },
+    {
+        "uuid": "a10",
+        "id": "8",
+        "name": "Proyecto H",
+        "start": "2025-10-20",
+        "end": "2025-11-05",
+        "allocation": 20
+    },
+    {
+        "uuid": "a11",
+        "id": "9",
+        "name": "Proyecto I",
+        "start": "2025-10-25",
+        "end": "2025-11-10",
+        "allocation": 90
+    }
+]

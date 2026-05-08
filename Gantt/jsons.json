@@ -1,0 +1,30 @@
+[
+    {
+        "id": "1",
+        "name": "Proyecto A",
+        "start": "2025-10-03",
+        "end": "2025-10-17",
+        "allocation": 50
+    },
+    {
+        "id": "2",
+        "name": "Proyecto B",
+        "start": "2025-10-10",
+        "end": "2025-10-20",
+        "allocation": 70
+    },
+    {
+        "id": "3",
+        "name": "Proyecto C",
+        "start": "2025-11-01",
+        "end": "2025-11-30",
+        "allocation": 30
+    },
+    {
+        "id": "4",
+        "name": "Proyecto D",
+        "start": "2025-10-06",
+        "end": "2025-10-26",
+        "allocation": 100
+    }
+]
